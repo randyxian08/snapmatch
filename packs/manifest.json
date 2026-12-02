@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "version": 1,
+ "minAppVersion": 4,
+ "scenes": [
+  {
+   "id": "pack1-dim-sum-basket",
+   "category": "food",
+   "unsplash": "1604632910793-c0601f361b34",
+   "tilt": 60,
+   "title": {
+    "en": "Dim sum, festive",
+    "zh-Hans": "喜庆点心"
+   },
+   "tip": {
+    "en": "High angle, basket in front, a colourful cloth filling the background.",
+    "zh-Hans": "高角度拍，蒸笼放前面，用花色桌布铺满背景。"
+   },
+   "sha256": "88a340ec7f9432756c95ed5291ed34969fda5fe8a3e75969c9e7ef55007deed5",
+   "bytes": 381597
+  },
+  {
+   "id": "pack1-dumpling-rows",
+   "category": "food",
+   "unsplash": "1589047133481-02b4a5327d89",
+   "tilt": 40,
+   "title": {
+    "en": "Rows of dumplings",
+    "zh-Hans": "一排排饺子"
+   },
+   "tip": {
+    "en": "Phone at 40°, rows running away from you, soft window light.",
+    "zh-Hans": "手机斜 40°，饺子一排排往远处排，用窗边柔光。"
+   },
+   "sha256": "a8803eebe72dbf07dbf35a7e78ac4ce9a1110b80fc0482bca207cf2ed9ea8105",
+   "bytes": 237341
+  }
+ ]
+}
